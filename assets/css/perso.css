@@ -54,14 +54,27 @@ html, body {
 }
 
 /* Bouton de langue FR / EN à droite du menu */
+#nav ul.icons.langue {
+	display: flex;
+	align-items: center;
+	height: 100%;
+}
+
+#nav ul.icons.langue li {
+	display: flex;
+	align-items: center;
+}
+
 #nav ul.icons.langue li a {
 	display: inline-block;
 	border: 2px solid #2e2a28;
 	border-radius: 4px;
 	color: #2e2a28;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
 	font-size: 0.8rem;
-	font-weight: 800;
-	letter-spacing: 0.1em;
+	font-weight: 900;
+	letter-spacing: 0.075em;
+	text-transform: uppercase;
 	line-height: 1;
 	padding: 0.55rem 0.7rem;
 	border-bottom: 2px solid #2e2a28;
@@ -84,7 +97,9 @@ html, body {
 	border: 2px solid #ffffff;
 	border-radius: 4px;
 	color: #ffffff;
-	font-weight: 800;
-	letter-spacing: 0.1em;
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-weight: 900;
+	letter-spacing: 0.075em;
+	text-transform: uppercase;
 	padding: 0.4rem 0.7rem;
 }
