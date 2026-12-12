@@ -1,0 +1,212 @@
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+	<head>
+		<title>My personal projects - Juliette Auriac</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/perso.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			/* Galeries photo : mosaïque qui respecte le format de chaque photo */
+			.galerie-perso { column-count: 3; column-gap: 1rem; margin-bottom: 2rem; }
+			.galerie-perso a { display: block; margin-bottom: 1rem; break-inside: avoid; }
+			.galerie-perso img { display: block; width: 100%; height: auto; border-radius: 6px; }
+			@media screen and (max-width: 736px) { .galerie-perso { column-count: 2; } }
+			/* Galerie danse : rangées de 2 paysages puis 3 portraits, photos de même hauteur dans chaque rangée (pas de trou) */
+			.galerie-rangees { margin-bottom: 2rem; }
+			.galerie-rangees .rangee { display: flex; gap: 1rem; margin-bottom: 1rem; }
+			.galerie-rangees a { display: block; flex-basis: 0; min-width: 0; border-bottom: 0; }
+			.galerie-rangees img { display: block; width: 100%; height: auto; border-radius: 6px; }
+			/* Agrandissement des photos sur la page (sans ouvrir de nouvel onglet) */
+			#zoom-photo { display: none; position: fixed; inset: 0; z-index: 10000; background: rgba(20, 18, 16, 0.92); align-items: center; justify-content: center; cursor: zoom-out; }
+			#zoom-photo.ouvert { display: flex; }
+			#zoom-photo img { max-width: 92vw; max-height: 88vh; border-radius: 6px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); }
+			#zoom-photo button { position: absolute; background: none !important; border: 0; box-shadow: none !important; color: #fff !important; font-size: 2.6rem; line-height: 1; padding: 0.5rem 1rem; cursor: pointer; height: auto; }
+			#zoom-photo .fermer { top: 0.5rem; right: 0.5rem; }
+			#zoom-photo .prec { left: 0.5rem; top: 50%; transform: translateY(-50%); }
+			#zoom-photo .suiv { right: 0.5rem; top: 50%; transform: translateY(-50%); }
+			.galerie-perso a, .galerie-rangees a { cursor: zoom-in; }
+		</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<a href="index-en.html" class="logo">Juliette Auriac</a>
+					</header>
+
+				<!-- Nav -->
+					<nav id="nav">
+						<ul class="links">
+							<li><a href="index-en.html">Home</a></li>
+							<li><a href="competences-en.html">Skills</a></li>
+							<li><a href="projets-universitaires-en.html">University projects</a></li>
+							<li><a href="experiences-professionnelles-en.html">Work experience</a></li>
+							<li class="active"><a href="projets-personnels-en.html">Personal projects</a></li>
+							<li><a href="contact-en.html">Contact</a></li>
+						</ul>
+						<ul class="icons langue"><li><a href="projets-personnels.html" lang="fr" title="Version française">FR</a></li></ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Post -->
+							<section class="post">
+								<header class="major">
+									<h1>My personal<br />
+									projects</h1>
+									<p>Outside of my studies, my passions keep me going: dance, which I have practised all my life, travelling and skiing.</p>
+								</header>
+
+								<!-- Danse -->
+								<h2>Dance</h2>
+								<p style="text-align: justify;">Dance is my greatest passion: I have been dancing since the age of three. Over the years, it has become much more than a hobby, a real way to express myself and share emotions with the audience.</p>
+								<p style="text-align: justify;">I was lucky enough to perform on many occasions: in my town's Christmas parades, for the Téléthon charity event, and in many shows for my dance school's galas. I even danced at half-time during a rugby match in Béziers, in front of a whole stadium. At one point, I was taking more than three classes a week, each lasting an hour and a half.</p>
+								<p style="text-align: justify;">Dance taught me rigour, perseverance and team spirit, but also how to handle stage fright and go on stage with confidence. Preparing a show, rehearsing until everything is perfect, then living the moment in front of the audience: this is probably what gave me my taste for events.</p>
+								<!-- Photos : remplace les fichiers images/perso/danse/ par tes photos (même nom), tous les formats sont acceptés -->
+								<div class="galerie-rangees">
+									<div class="rangee">
+										<a href="images/perso/danse/danse-1.jpg" target="_blank" style="flex-grow: 1.6014;"><img src="images/perso/danse/danse-1.jpg" alt="Danse 1" /></a>
+										<a href="images/perso/danse/danse-2.jpg" target="_blank" style="flex-grow: 1.5005;"><img src="images/perso/danse/danse-2.jpg" alt="Danse 2" /></a>
+									</div>
+									<div class="rangee">
+										<a href="images/perso/danse/danse-4.jpg" target="_blank" style="flex-grow: 0.8502;"><img src="images/perso/danse/danse-4.jpg" alt="Danse 4" /></a>
+										<a href="images/perso/danse/danse-10.jpg" target="_blank" style="flex-grow: 0.8497;"><img src="images/perso/danse/danse-10.jpg" alt="Danse 10" /></a>
+										<a href="images/perso/danse/danse-7.jpg" target="_blank" style="flex-grow: 0.8499;"><img src="images/perso/danse/danse-7.jpg" alt="Danse 7" /></a>
+									</div>
+									<div class="rangee">
+										<a href="images/perso/danse/danse-5.jpg" target="_blank" style="flex-grow: 1.3333;"><img src="images/perso/danse/danse-5.jpg" alt="Danse 5" /></a>
+										<a href="images/perso/danse/danse-6.jpg" target="_blank" style="flex-grow: 1.2915;"><img src="images/perso/danse/danse-6.jpg" alt="Danse 6" /></a>
+									</div>
+									<div class="rangee">
+										<a href="images/perso/danse/danse-3.jpg" target="_blank" style="flex-grow: 0.7500;"><img src="images/perso/danse/danse-3.jpg" alt="Danse 3" /></a>
+										<a href="images/perso/danse/danse-13.jpg" target="_blank" style="flex-grow: 1.0694;"><img src="images/perso/danse/danse-13.jpg" alt="Danse 13" /></a>
+										<a href="images/perso/danse/danse-11.jpg" target="_blank" style="flex-grow: 0.5650;"><img src="images/perso/danse/danse-11.jpg" alt="Danse 11" /></a>
+									</div>
+									<div class="rangee">
+										<a href="images/perso/danse/danse-8.jpg" target="_blank" style="flex-grow: 1.2987;"><img src="images/perso/danse/danse-8.jpg" alt="Danse 8" /></a>
+										<a href="images/perso/danse/danse-14.jpg" target="_blank" style="flex-grow: 1.3333;"><img src="images/perso/danse/danse-14.jpg" alt="Danse 14" /></a>
+										<a href="images/perso/danse/danse-12.jpg" target="_blank" style="flex-grow: 1.2333;"><img src="images/perso/danse/danse-12.jpg" alt="Danse 12" /></a>
+									</div>
+								</div>
+								<hr />
+
+								<!-- Voyages -->
+								<h2>Travelling</h2>
+								<p style="text-align: justify;">Travelling allows me to discover new landscapes, new cultures and new ways of life. Among my favourite destinations are the Balearic Islands.</p>
+
+								<h3>Mallorca</h3>
+								<p style="text-align: justify;">Mallorca won me over with the variety of its landscapes. I loved getting lost in the golden stone streets of its villages, discovering the impressive Palma cathedral, then enjoying the turquoise sea at the foot of the cliffs. Between heritage, nature and little everyday details, like a colourful shutter or a cat in the sun, every day offered something new to see.</p>
+								<!-- Photos : remplace les fichiers images/perso/majorque/ par tes photos (même nom), tous les formats sont acceptés -->
+								<div class="galerie-perso">
+									<a href="images/perso/majorque/majorque-1.jpg" target="_blank"><img src="images/perso/majorque/majorque-1.jpg" alt="Majorque 1" /></a>
+									<a href="images/perso/majorque/majorque-2.jpg" target="_blank"><img src="images/perso/majorque/majorque-2.jpg" alt="Majorque 2" /></a>
+									<a href="images/perso/majorque/majorque-3.jpg" target="_blank"><img src="images/perso/majorque/majorque-3.jpg" alt="Majorque 3" /></a>
+									<a href="images/perso/majorque/majorque-4.jpg" target="_blank"><img src="images/perso/majorque/majorque-4.jpg" alt="Majorque 4" /></a>
+									<a href="images/perso/majorque/majorque-5.jpg" target="_blank"><img src="images/perso/majorque/majorque-5.jpg" alt="Majorque 5" /></a>
+									<a href="images/perso/majorque/majorque-6.jpg" target="_blank"><img src="images/perso/majorque/majorque-6.jpg" alt="Majorque 6" /></a>
+									<a href="images/perso/majorque/majorque-7.jpg" target="_blank"><img src="images/perso/majorque/majorque-7.jpg" alt="Majorque 7" /></a>
+									<a href="images/perso/majorque/majorque-8.jpg" target="_blank"><img src="images/perso/majorque/majorque-8.jpg" alt="Majorque 8" /></a>
+									<a href="images/perso/majorque/majorque-9.jpg" target="_blank"><img src="images/perso/majorque/majorque-9.jpg" alt="Majorque 9" /></a>
+								</div>
+
+								<h3>Menorca</h3>
+								<p style="text-align: justify;">Quieter and wilder, Menorca is an island where you take your time. I discovered villages with all-white houses, coves with crystal-clear water and spectacular cliffs, and even a bar carved into the rock above the sea. The sunsets over the horizon will remain some of my best travel memories.</p>
+								<!-- Photos : remplace les fichiers images/perso/minorque/ par tes photos (même nom), tous les formats sont acceptés -->
+								<div class="galerie-perso">
+									<a href="images/perso/minorque/minorque-1.jpg" target="_blank"><img src="images/perso/minorque/minorque-1.jpg" alt="Minorque 1" /></a>
+									<a href="images/perso/minorque/minorque-2.jpg" target="_blank"><img src="images/perso/minorque/minorque-2.jpg" alt="Minorque 2" /></a>
+									<a href="images/perso/minorque/minorque-3.jpg" target="_blank"><img src="images/perso/minorque/minorque-3.jpg" alt="Minorque 3" /></a>
+									<a href="images/perso/minorque/minorque-4.jpg" target="_blank"><img src="images/perso/minorque/minorque-4.jpg" alt="Minorque 4" /></a>
+									<a href="images/perso/minorque/minorque-5.jpg" target="_blank"><img src="images/perso/minorque/minorque-5.jpg" alt="Minorque 5" /></a>
+									<a href="images/perso/minorque/minorque-6.jpg" target="_blank"><img src="images/perso/minorque/minorque-6.jpg" alt="Minorque 6" /></a>
+									<a href="images/perso/minorque/minorque-7.jpg" target="_blank"><img src="images/perso/minorque/minorque-7.jpg" alt="Minorque 7" /></a>
+									<a href="images/perso/minorque/minorque-8.jpg" target="_blank"><img src="images/perso/minorque/minorque-8.jpg" alt="Minorque 8" /></a>
+									<a href="images/perso/minorque/minorque-9.jpg" target="_blank"><img src="images/perso/minorque/minorque-9.jpg" alt="Minorque 9" /></a>
+								</div>
+								<hr />
+
+								<!-- Ski -->
+								<h2>Skiing</h2>
+								<p style="text-align: justify;">Skiing is a real tradition in my family. Since I was little, we have gone to the mountains every year at Christmas time to ski together. Over time, these holidays have become a ritual I look forward to: days on the slopes, snowy landscapes and moments shared with my family.</p>
+								<p style="text-align: justify;">This trip in the middle of winter gives me a real break in the school year. It allows me to switch off from my studies, recharge in the fresh air and come back with more energy for the rest of the year.</p>
+								<!-- Photos : remplace les fichiers images/perso/ski/ par tes photos (même nom), tous les formats sont acceptés -->
+								<div class="galerie-perso">
+									<a href="images/perso/ski/ski-1.jpg" target="_blank"><img src="images/perso/ski/ski-1.jpg" alt="Ski 1" /></a>
+									<a href="images/perso/ski/ski-2.jpg" target="_blank"><img src="images/perso/ski/ski-2.jpg" alt="Ski 2" /></a>
+									<a href="images/perso/ski/ski-3.jpg" target="_blank"><img src="images/perso/ski/ski-3.jpg" alt="Ski 3" /></a>
+									<a href="images/perso/ski/ski-4.jpg" target="_blank"><img src="images/perso/ski/ski-4.jpg" alt="Ski 4" /></a>
+									<a href="images/perso/ski/ski-5.jpg" target="_blank"><img src="images/perso/ski/ski-5.jpg" alt="Ski 5" /></a>
+									<a href="images/perso/ski/ski-6.jpg" target="_blank"><img src="images/perso/ski/ski-6.jpg" alt="Ski 6" /></a>
+									<a href="images/perso/ski/ski-7.jpg" target="_blank"><img src="images/perso/ski/ski-7.jpg" alt="Ski 7" /></a>
+									<a href="images/perso/ski/ski-8.jpg" target="_blank"><img src="images/perso/ski/ski-8.jpg" alt="Ski 8" /></a>
+									<a href="images/perso/ski/ski-9.jpg" target="_blank"><img src="images/perso/ski/ski-9.jpg" alt="Ski 9" /></a>
+								</div>
+
+							</section>
+
+					</div>
+
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; Juliette Auriac</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+		<!-- Agrandissement des photos : un clic agrandit la photo sur la page, Échap ou un clic pour fermer, flèches pour passer à la suivante -->
+			<div id="zoom-photo">
+				<button class="fermer" aria-label="Close">&times;</button>
+				<button class="prec" aria-label="Previous photo">&#8249;</button>
+				<img src="" alt="" />
+				<button class="suiv" aria-label="Next photo">&#8250;</button>
+			</div>
+			<script>
+				(function () {
+					var zoom = document.getElementById('zoom-photo'), img = zoom.querySelector('img');
+					var liens = [], actuel = 0;
+					function afficher(i) { actuel = (i + liens.length) % liens.length; img.src = liens[actuel].href; img.alt = liens[actuel].querySelector('img').alt; }
+					function fermer() { zoom.classList.remove('ouvert'); img.src = ''; }
+					document.querySelectorAll('.galerie-perso, .galerie-rangees').forEach(function (galerie) {
+						galerie.querySelectorAll('a').forEach(function (lien) {
+							lien.addEventListener('click', function (e) {
+								e.preventDefault();
+								liens = Array.prototype.slice.call(galerie.querySelectorAll('a'));
+								afficher(liens.indexOf(lien)); zoom.classList.add('ouvert');
+							});
+						});
+					});
+					zoom.addEventListener('click', function (e) { if (e.target === zoom || e.target === img) fermer(); });
+					zoom.querySelector('.fermer').addEventListener('click', fermer);
+					zoom.querySelector('.prec').addEventListener('click', function () { afficher(actuel - 1); });
+					zoom.querySelector('.suiv').addEventListener('click', function () { afficher(actuel + 1); });
+					document.addEventListener('keydown', function (e) {
+						if (!zoom.classList.contains('ouvert')) return;
+						if (e.key === 'Escape') fermer();
+						if (e.key === 'ArrowLeft') afficher(actuel - 1);
+						if (e.key === 'ArrowRight') afficher(actuel + 1);
+					});
+				})();
+			</script>
+
+	</body>
+</html>

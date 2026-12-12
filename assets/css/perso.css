@@ -1,0 +1,90 @@
+/* Personnalisation : fond beige clair à la place du fond marron du template */
+
+/* Fond du site */
+#wrapper > .bg {
+	background-color: #f3ebe0;
+	background-image: none;
+}
+
+/* Textes en haut de page (nom, phrase d'accueil, flèche) : passent en foncé */
+#intro,
+#intro h1,
+#intro p,
+#header {
+	color: #2e2a28;
+}
+
+#intro .button {
+	box-shadow: inset 0 0 0 2px #2e2a28;
+	color: #2e2a28 !important;
+}
+
+#header .logo {
+	border-color: #2e2a28;
+	color: #2e2a28;
+}
+
+/* Menu : liens foncés sur une bande légèrement teintée */
+#nav {
+	background: rgba(46, 42, 40, 0.08);
+}
+
+#nav ul.links li a {
+	color: #2e2a28;
+}
+
+#nav ul.links li.active {
+	background-color: #ffffff;
+}
+
+/* Copyright en bas de page */
+#copyright,
+#copyright a {
+	color: rgba(46, 42, 40, 0.55);
+}
+
+/* Couleur de base de la page (visible pendant le chargement) */
+html, body {
+	background-color: #f3ebe0;
+}
+
+/* Voile de chargement du template : beige au lieu de noir (sinon la page apparaît noire au début) */
+#wrapper.fade-in:before {
+	background: #f3ebe0;
+}
+
+/* Bouton de langue FR / EN à droite du menu */
+#nav ul.icons.langue li a {
+	display: inline-block;
+	border: 2px solid #2e2a28;
+	border-radius: 4px;
+	color: #2e2a28;
+	font-size: 0.8rem;
+	font-weight: 800;
+	letter-spacing: 0.1em;
+	line-height: 1;
+	padding: 0.55rem 0.7rem;
+	border-bottom: 2px solid #2e2a28;
+}
+
+#nav ul.icons.langue li a:hover {
+	background: #2e2a28;
+	color: #f3ebe0 !important;
+}
+
+/* Dans le menu mobile (fond sombre) : bouton clair */
+#navPanel ul.icons.langue {
+	margin-top: 1.5rem;
+	padding-left: 0;
+	list-style: none;
+}
+
+#navPanel ul.icons.langue li a {
+	display: inline-block;
+	border: 2px solid #ffffff;
+	border-radius: 4px;
+	color: #ffffff;
+	font-weight: 800;
+	letter-spacing: 0.1em;
+	padding: 0.4rem 0.7rem;
+}
